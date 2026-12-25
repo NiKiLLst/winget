@@ -6,3 +6,5 @@ logs/JoinDomainState.txt
 .vscode/
 # Impostazioni locali Claude Code (per-utente, non versionate)
 .claude/settings.local.json
+# segreti runtime: mai in git (copia cifrata nel vault SOPS)
+.env
